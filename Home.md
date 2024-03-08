@@ -10,7 +10,7 @@ DNS-palvemien tehtävä on kertoa, mista ip-osoitteesta palvelin löytyy. Esimer
 Kun rakennetaan Windows-toimialue (domain) ensin asennetaan hakemistopalvelin (Active Directory), jonka asennuksen yhteydessä luodaan toimialueen DNS-palvelin. Kaikissa toimialueissa liitettävissä koneissa ensisijaisena DNS-palvelimena pitää olla tämän palvelimen IP-osoite. Esimerkiksi `192.168.196.10` . Jotta AD:n DNA-palvelin löytäisi luokan DNS-palvelimet, sen asetuksiin on määriteltävä **forward**-palvelimiksi luokan DNS-palvelimet `10.66.0.2` ja `10.66.0.3` . Forwarder-palvelimeksi voi tarvittaessa myös määritellä VMWaren DNS-palvelimen `192.168.196.2` , koska siitä on forward-määritys luokan palvelimiin.
 
 ## DHCP-palvelin
-VMWaren Nat-verkossa on DHCP-palvelin (Dynamic Hos Configuration Protocol). Sen tehtävänä on antaa koneille niiden tarvitsemat IP-asetukset.
+VMWaren Nat-verkossa on DHCP-palvelin (Dynamic Host Configuration Protocol). Sen tehtävänä on antaa koneille niiden tarvitsemat IP-asetukset.
 
 * IP-osoite
 * Verkkopeite
