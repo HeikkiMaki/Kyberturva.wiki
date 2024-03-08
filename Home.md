@@ -23,3 +23,9 @@ Valitettavasti VMWaren DHCP ei osaa antaa AD-palvelimeen intergroidun DNS-palvel
 * Verkkobittien määrä: 24
 * Reitittimen osoite: `192.168.196.2` (VMWaren Gateway)
 * Ensisijainen DNS-palvelin: `192.168.196.10` (AD-koneen IP-osoite) 
+
+## Reititin
+Reitittimen tehtävä on mahdollistaa verkkojen välinen tietoliikenne. VMWare Gateway `192.168.196.2` yhdistää virtuaalinen verkon `192.168.196.0/24` luokan verkkoon. Luokan verkossa oleva reititin taas muodostaa yhteyden Internet-operaattorin verkkoon ja operaattorin muut reittimet lopulta internetiin.
+
+## NAT-prosessi
+Reittimeen on intergroitu NAT-palvelu (Network Address Translation), joka muuttaa VMWare-verkon käyttämät IP-osoittee oikeian koneen käyttämäksi IP-osoitteeksi.
