@@ -1,7 +1,7 @@
 # VMWare-verkko 
 
 Vmvare NAT-verkossa on valmiina TCP/IP-verkko ydinpalvelut. Koulun koneissa verkko on seuraavanlainen.
-![VMWare verkko drawio](https://github.com/HeikkiMaki/Kyberturva/assets/162703233/47511e36-9969-406a-99f1-c2f88d0cccdf)
+![VMWare verkko2 drawio](https://github.com/HeikkiMaki/Kyberturva/assets/162703233/cde66bc6-f8d7-4b18-910e-b3b0aad44aec)
 
 
 ## DNS-palvelimet
