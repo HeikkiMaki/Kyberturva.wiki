@@ -1,6 +1,7 @@
 # VMWare-verkko 
 
 Vmvare NAT-verkossa on valmiina TCP/IP-verkko ydinpalvelut. Koulun koneissa verkko on seuraavanlainen.
+
 VMWare Nat-network contains TCP/IP core services. Clasroom computer has a following structure: 
 
 ![VMWare verkko2 drawio](https://github.com/HeikkiMaki/Kyberturva/assets/162703233/cde66bc6-f8d7-4b18-910e-b3b0aad44aec)
