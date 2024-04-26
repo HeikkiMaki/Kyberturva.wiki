@@ -105,4 +105,6 @@ Network Destination        Netmask          Gateway       Interface  Metric
 Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaaamien verkkojen liikenne ohjataan reitittimen `192.168.231.1` kautta ja että verkkokortilla `192.168.231.117`on siihen suhteellisen nopea yhteys (Metric 25).
 > :warning: Tämä ns. kustannus (Metric) vaihtelee eri käyttöjärjestelmissä. Nykyisissä Windows reititystaulussa suuremat numerot tarkoittavat parempaa nopeutta. Monissa missä järjestelmissä pieni numero merkitsee nopeampaa yhteyttä ja 255 tarkoittaa saavuttamatonta verkkoa eli katkennetua yhteyttä. Uusimissa Windows-verisossa kustannukset kuvaavat verkon nopeutta. 
 
+Seuraavaks selvitetään, onko palomuuri virheellinen sääntö joka estää yhteyden muodostamisen.  
+
  
